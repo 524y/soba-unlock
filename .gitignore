@@ -1,0 +1,14 @@
+# ESP-IDF
+firmware/**/build/
+firmware/**/managed_components/
+firmware/**/sdkconfig.old
+firmware/**/dependencies.lock
+# Python
+__pycache__/
+*.pyc
+.venv/
+# raw measurement logs (summaries go to docs/experiments/)
+logs/
+# local Claude settings
+.claude/settings.local.json
+firmware/**/build-*/

@@ -1,0 +1,5 @@
+# M5Stamp S3 (8MB flash, SK6812 on GPIO21). Build:
+#   idf.py -B build-stamp -D SDKCONFIG=build-stamp/sdkconfig -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.stamp" build
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_SOBA_NAME="stamp unlock"
+CONFIG_SOBA_LED_GPIO=21

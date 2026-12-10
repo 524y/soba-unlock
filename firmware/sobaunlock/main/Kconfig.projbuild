@@ -1,0 +1,8 @@
+menu "sobaunlock"
+config SOBA_NAME
+    string "BLE advertising / USB product name"
+    default "soba unlock"
+config SOBA_LED_GPIO
+    int "Status LED (WS2812) GPIO"
+    default 48
+endmenu

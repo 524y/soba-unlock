@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="'Noto Sans CJK JP','Hiragino Sans',sans-serif">
+<style>
+svg{--bg:#fff;--t1:#1f1f1f;--t2:#666;--grid:#e6e6e6;--band:#f3f3f3;--s1:#257de0;--s2:#f47230;--thr:#8a8a8a}
+@media (prefers-color-scheme:dark){svg{--bg:#191919;--t1:#efefef;--t2:#9c9c9c;--grid:#2e2e2e;--band:#232323;--s1:#338ced;--s2:#e76624;--thr:#8a8a8a}}
+text{fill:var(--t2);font-size:12px} .t1{fill:var(--t1)} .h{fill:transparent} .h:hover{fill:var(--t2);fill-opacity:.12}
+</style>
+<rect width="960" height="470" fill="var(--bg)"/>
+<text x="64" y="26" class="t1" style="font-size:16px;font-weight:600">同じ場所に並べた 2 台の接続 RSSI（1 秒中央値、2026-12-09）</text>
+<text x="64" y="46">soba unlock＝現行ボード（ブレッドボード上）／stamp unlock＝M5Stamp S3。スマホは edge 60、2 台に同時接続</text>
+<text x="195.0" y="62" text-anchor="middle" class="t1">机上</text>
+<rect x="326.0" y="70" width="149.7" height="336" fill="var(--band)"/>
+<text x="400.9" y="62" text-anchor="middle" class="t1">少し離した</text>
+<text x="521.9" y="62" text-anchor="middle" class="t1">机上に戻した</text>
+<rect x="568.0" y="70" width="137.2" height="336" fill="var(--band)"/>
+<text x="636.7" y="62" text-anchor="middle" class="t1">ポケット</text>
+<rect x="705.3" y="70" width="84.8" height="336" fill="var(--band)"/>
+<text x="747.7" y="62" text-anchor="middle" class="t1">離席（お茶くみ）</text>
+<text x="820.1" y="62" text-anchor="middle" class="t1">机上</text>
+<line x1="64" x2="850" y1="94.0" y2="94.0" stroke="var(--grid)"/><text x="56" y="98.0" text-anchor="end">-30</text>
+<line x1="64" x2="850" y1="142.0" y2="142.0" stroke="var(--grid)"/><text x="56" y="146.0" text-anchor="end">-40</text>
+<line x1="64" x2="850" y1="190.0" y2="190.0" stroke="var(--grid)"/><text x="56" y="194.0" text-anchor="end">-50</text>
+<line x1="64" x2="850" y1="238.0" y2="238.0" stroke="var(--grid)"/><text x="56" y="242.0" text-anchor="end">-60</text>
+<line x1="64" x2="850" y1="286.0" y2="286.0" stroke="var(--grid)"/><text x="56" y="290.0" text-anchor="end">-70</text>
+<line x1="64" x2="850" y1="334.0" y2="334.0" stroke="var(--grid)"/><text x="56" y="338.0" text-anchor="end">-80</text>
+<line x1="64" x2="850" y1="382.0" y2="382.0" stroke="var(--grid)"/><text x="56" y="386.0" text-anchor="end">-90</text>
+<text transform="translate(18,238.0) rotate(-90)" text-anchor="middle">RSSI [dBm]</text>
+<text x="176.3" y="424" text-anchor="middle">09:49</text>
+<text x="326.0" y="424" text-anchor="middle">09:50</text>
+<text x="475.7" y="424" text-anchor="middle">09:51</text>
+<text x="625.4" y="424" text-anchor="middle">09:52</text>
+<text x="775.1" y="424" text-anchor="middle">09:53</text>
+<line x1="64" x2="850" y1="214.0" y2="214.0" stroke="var(--thr)" stroke-dasharray="5 4"/><text x="70" y="209.0">unlock 判定 -55（2 秒中央値）</text>
+<line x1="64" x2="850" y1="247.6" y2="247.6" stroke="var(--thr)" stroke-dasharray="5 4"/><text x="70" y="242.6">lock 判定 -62（5 秒中央値）</text>
+<line x1="732.7" x2="732.7" y1="70" y2="406" stroke="var(--t1)" stroke-width="1"/><text x="728.7" y="82" text-anchor="end" class="t1">lock 52:43</text>
+<line x1="797.6" x2="797.6" y1="70" y2="406" stroke="var(--t1)" stroke-width="1"/><text x="801.6" y="82" text-anchor="start" class="t1">unlock 53:09</text>
+<polyline points="65.2,110.8 67.7,98.8 70.2,101.2 72.7,101.2 75.2,98.8 77.7,101.2 80.2,98.8 82.7,98.8 85.2,108.4 87.7,108.4 90.2,101.2 92.7,103.6 95.2,103.6 97.7,106.0 100.2,98.8 102.7,110.8 105.2,113.2 107.7,151.6 110.2,118.0 112.7,132.4 115.2,154.0 117.6,101.2 120.1,158.8 122.6,144.4 125.1,144.4 127.6,127.6 130.1,132.4 132.6,125.2 135.1,139.6 137.6,134.8 140.1,118.0 142.6,110.8 145.1,106.0 147.6,122.8 150.1,151.6 152.6,187.6 155.1,158.8 157.6,170.8 160.1,139.6 162.6,144.4 165.1,142.0 167.6,134.8 170.0,130.0 172.5,139.6 175.0,115.6 177.5,125.2 180.0,130.0 182.5,127.6 185.0,134.8 187.5,142.0 190.0,130.0 192.5,115.6 195.0,127.6 197.5,132.4 200.0,134.8 202.5,122.8 205.0,125.2 207.5,142.0 210.0,134.8 212.5,132.4 215.0,127.6 217.5,132.4 220.0,130.0 222.4,127.6 224.9,127.6 227.4,115.6 229.9,113.2 232.4,127.6 234.9,122.8 237.4,122.8 239.9,144.4 242.4,118.0 244.9,122.8 247.4,137.2 249.9,127.6 252.4,120.4 254.9,132.4 257.4,113.2 259.9,110.8 262.4,122.8 264.9,118.0 267.4,122.8 269.9,108.4 272.4,132.4 274.8,120.4 277.3,113.2 279.8,122.8 282.3,118.0 284.8,122.8 287.3,122.8 289.8,122.8 292.3,118.0 294.8,122.8 297.3,110.8 299.8,132.4 302.3,122.8 304.8,130.0 307.3,122.8 309.8,125.2 312.3,122.8 314.8,120.4 317.3,118.0 319.8,118.0 322.3,125.2 324.8,127.6 327.2,122.8 329.7,204.4 332.2,168.4 334.7,190.0 337.2,175.6 339.7,161.2 342.2,163.6 344.7,178.0 347.2,168.4 349.7,180.4 352.2,180.4 354.7,182.8 357.2,185.2 359.7,185.2 362.2,187.6 364.7,199.6 367.2,190.0 369.7,175.6 372.2,190.0 374.7,175.6 377.2,190.0 379.6,185.2 382.1,187.6 384.6,185.2 387.1,185.2 389.6,185.2 392.1,175.6 394.6,175.6 397.1,187.6 399.6,190.0 402.1,187.6 404.6,180.4 407.1,190.0 409.6,180.4 412.1,187.6 414.6,175.6 417.1,187.6 419.6,187.6 422.1,168.4 424.6,190.0 427.1,168.4 429.6,190.0 432.0,187.6 434.5,185.2 437.0,178.0 439.5,173.2 442.0,170.8 444.5,199.6 447.0,187.6 449.5,194.8 452.0,180.4 454.5,190.0 457.0,182.8 459.5,166.0 462.0,173.2 464.5,235.6 467.0,180.4 469.5,180.4 472.0,168.4 474.5,166.0 477.0,187.6 479.5,120.4 482.0,115.6 484.4,132.4 486.9,122.8 489.4,122.8 491.9,130.0 494.4,118.0 496.9,122.8 499.4,118.0 501.9,127.6 504.4,127.6 506.9,118.0 509.4,118.0 511.9,118.0 514.4,118.0 516.9,113.2 519.4,118.0 521.9,118.0 524.4,118.0 526.9,113.2 529.4,113.2 531.9,118.0 534.4,113.2 536.8,115.6 539.3,118.0 541.8,132.4 544.3,120.4 546.8,118.0 549.3,118.0 551.8,125.2 554.3,120.4 556.8,113.2 559.3,113.2 561.8,122.8 564.3,118.0 566.8,134.8 569.3,170.8 571.8,180.4 574.3,175.6 576.8,202.0 579.3,197.2 581.8,182.8 584.3,192.4 586.8,163.6 589.2,173.2 591.7,194.8 594.2,190.0 596.7,168.4 599.2,166.0 601.7,168.4 604.2,182.8 606.7,170.8 609.2,194.8 611.7,199.6 614.2,173.2 616.7,197.2 619.2,173.2 621.7,170.8 624.2,170.8 626.7,168.4 629.2,194.8 631.7,182.8 634.2,182.8 636.7,197.2 639.2,182.8 641.6,182.8 644.1,194.8 646.6,175.6 649.1,199.6 651.6,175.6 654.1,221.2 656.6,190.0 659.1,190.0 661.6,180.4 664.1,154.0 666.6,182.8 669.1,194.8 671.6,199.6 674.1,187.6 676.6,190.0 679.1,202.0 681.6,190.0 684.1,190.0 686.6,190.0 689.1,190.0 691.6,190.0 694.0,194.8 696.5,187.6 699.0,194.8 701.5,190.0 704.0,190.0 706.5,199.6 709.0,199.6 711.5,221.2 714.0,214.0 716.5,230.8 719.0,216.4 721.5,223.6 724.0,276.4 726.5,262.0 729.0,250.0 731.5,242.8 734.0,278.8 736.5,276.4 739.0,269.2 741.5,269.2 744.0,245.2 746.4,254.8 748.9,271.6 751.4,290.8 753.9,274.0 756.4,281.2 758.9,310.0 761.4,310.0 763.9,266.8 766.4,271.6 768.9,257.2 771.4,290.8 773.9,286.0 776.4,264.4 778.9,259.6 781.4,264.4 783.9,223.6 786.4,218.8 788.9,197.2 791.4,182.8 793.9,137.2 796.4,151.6 798.8,106.0 801.3,108.4 803.8,103.6 806.3,110.8 808.8,108.4 811.3,103.6 813.8,106.0 816.3,103.6 818.8,108.4 821.3,103.6 823.8,106.0 826.3,108.4 828.8,103.6 831.3,113.2 833.8,108.4 836.3,110.8 838.8,108.4 841.3,115.6 843.8,108.4 846.3,108.4 848.8,113.2" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="848.8" cy="113.2" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<polyline points="65.2,108.4 67.7,108.4 70.2,110.8 72.7,108.4 75.2,108.4 77.7,108.4 80.2,108.4 82.7,108.4 85.2,108.4 87.7,108.4 90.2,108.4 92.7,106.0 95.2,122.8 97.7,139.6 100.2,125.2 102.7,144.4 105.2,158.8 107.7,166.0 110.2,139.6 112.7,134.8 115.2,163.6 117.6,151.6 120.1,127.6 122.6,137.2 125.1,137.2 127.6,132.4 130.1,132.4 132.6,139.6 135.1,180.4 137.6,173.2 140.1,156.4 142.6,142.0 145.1,149.2 147.6,149.2 150.1,151.6 152.6,156.4 155.1,142.0 157.6,158.8 160.1,185.2 162.6,154.0 165.1,130.0 167.6,118.0 170.0,127.6 172.5,146.8 175.0,170.8 177.5,142.0 180.0,182.8 182.5,182.8 185.0,137.2 187.5,168.4 190.0,130.0 192.5,142.0 195.0,139.6 197.5,139.6 200.0,132.4 202.5,132.4 205.0,130.0 207.5,134.8 210.0,132.4 212.5,132.4 215.0,132.4 217.5,132.4 220.0,130.0 222.4,132.4 224.9,118.0 227.4,127.6 229.9,132.4 232.4,132.4 234.9,132.4 237.4,127.6 239.9,137.2 242.4,127.6 244.9,127.6 247.4,132.4 249.9,120.4 252.4,132.4 254.9,134.8 257.4,137.2 259.9,137.2 262.4,137.2 264.9,132.4 267.4,137.2 269.9,125.2 272.4,130.0 274.8,125.2 277.3,127.6 279.8,118.0 282.3,122.8 284.8,125.2 287.3,127.6 289.8,125.2 292.3,130.0 294.8,134.8 297.3,134.8 299.8,118.0 302.3,127.6 304.8,118.0 307.3,130.0 309.8,132.4 312.3,137.2 314.8,132.4 317.3,137.2 319.8,137.2 322.3,137.2 324.8,134.8 327.2,180.4 329.7,290.8 332.2,290.8 334.7,293.2 337.2,300.4 339.7,305.2 342.2,293.2 344.7,290.8 347.2,298.0 349.7,300.4 352.2,187.6 354.7,281.2 357.2,293.2 359.7,278.8 362.2,293.2 364.7,293.2 367.2,290.8 369.7,305.2 372.2,197.2 374.7,187.6 377.2,300.4 379.6,235.6 382.1,283.6 384.6,283.6 387.1,283.6 389.6,242.8 392.1,302.8 394.6,286.0 397.1,293.2 399.6,290.8 402.1,199.6 404.6,298.0 407.1,281.2 409.6,293.2 412.1,305.2 414.6,288.4 417.1,276.4 419.6,295.6 422.1,307.6 424.6,281.2 427.1,288.4 429.6,283.6 432.0,295.6 434.5,247.6 437.0,190.0 439.5,293.2 442.0,298.0 444.5,295.6 447.0,286.0 449.5,283.6 452.0,298.0 454.5,230.8 457.0,293.2 459.5,230.8 462.0,295.6 464.5,276.4 467.0,276.4 469.5,238.0 472.0,278.8 474.5,233.2 477.0,190.0 479.5,170.8 482.0,163.6 484.4,161.2 486.9,156.4 489.4,161.2 491.9,166.0 494.4,170.8 496.9,166.0 499.4,163.6 501.9,163.6 504.4,163.6 506.9,170.8 509.4,163.6 511.9,166.0 514.4,168.4 516.9,161.2 519.4,166.0 521.9,161.2 524.4,161.2 526.9,161.2 529.4,163.6 531.9,166.0 534.4,161.2 536.8,163.6 539.3,161.2 541.8,163.6 544.3,170.8 546.8,170.8 549.3,161.2 551.8,156.4 554.3,166.0 556.8,166.0 559.3,166.0 561.8,166.0 564.3,166.0 566.8,154.0 569.3,278.8 571.8,283.6 574.3,295.6 576.8,295.6 579.3,293.2 581.8,300.4 584.3,305.2 586.8,286.0 589.2,286.0 591.7,293.2 594.2,293.2 596.7,300.4 599.2,300.4 601.7,293.2 604.2,290.8 606.7,305.2 609.2,290.8 611.7,305.2 614.2,300.4 616.7,295.6 619.2,290.8 621.7,300.4 624.2,298.0 626.7,290.8 629.2,300.4 631.7,290.8 634.2,298.0 636.7,288.4 639.2,290.8 641.6,288.4 644.1,295.6 646.6,302.8 649.1,300.4 651.6,307.6 654.1,300.4 656.6,298.0 659.1,295.6 661.6,288.4 664.1,283.6 666.6,192.4 669.1,233.2 671.6,252.4 674.1,230.8 676.6,276.4 679.1,185.2 681.6,283.6 684.1,185.2 686.6,286.0 689.1,278.8 691.6,185.2 694.0,290.8 696.5,238.0 699.0,283.6 701.5,180.4 704.0,199.6 706.5,240.4 709.0,281.2 711.5,305.2 714.0,310.0 716.5,312.4 719.0,326.8 721.5,338.8 724.0,348.4 726.5,386.8 729.0,386.8 731.5,372.4 734.0,384.4 736.5,372.4 739.0,350.8 741.5,355.6 744.0,365.2 746.4,382.0 748.9,377.2 751.4,389.2 753.9,377.2 756.4,386.8 758.9,386.8 761.4,398.8 763.9,374.8 766.4,372.4 768.9,370.0 771.4,377.2 773.9,370.0 776.4,360.4 778.9,355.6 781.4,362.8 783.9,326.8 786.4,293.2 788.9,290.8 791.4,199.6 793.9,178.0 796.4,151.6 798.8,149.2 801.3,146.8 803.8,134.8 806.3,144.4 808.8,137.2 811.3,144.4 813.8,142.0 816.3,139.6 818.8,142.0 821.3,146.8 823.8,134.8 826.3,142.0 828.8,130.0 831.3,122.8 833.8,146.8 836.3,137.2 838.8,142.0 841.3,139.6 843.8,137.2 846.3,142.0 848.8,142.0" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="848.8" cy="142.0" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<text x="860" y="117.2" class="t1">soba unlock</text><text x="860" y="146.0" class="t1">stamp unlock</text>
+<line x1="64" x2="84" y1="448" y2="448" stroke="var(--s1)" stroke-width="2"/><text x="90" y="452" class="t1">soba unlock（現行ボード）</text>
+<line x1="304" x2="324" y1="448" y2="448" stroke="var(--s2)" stroke-width="2"/><text x="330" y="452" class="t1">stamp unlock（M5Stamp S3）</text>
+<text x="950" y="452" text-anchor="end">-95 未満は下端に表示</text>
+<rect class="h" x="64.0" y="70" width="2.50" height="336"><title>09:48:15  soba -34 / stamp -33 dBm</title></rect>
+<rect class="h" x="66.5" y="70" width="2.50" height="336"><title>09:48:16  soba -31 / stamp -33 dBm</title></rect>
+<rect class="h" x="69.0" y="70" width="2.50" height="336"><title>09:48:17  soba -32 / stamp -34 dBm</title></rect>
+<rect class="h" x="71.5" y="70" width="2.50" height="336"><title>09:48:18  soba -32 / stamp -33 dBm</title></rect>
+<rect class="h" x="74.0" y="70" width="2.50" height="336"><title>09:48:19  soba -31 / stamp -33 dBm</title></rect>
+<rect class="h" x="76.5" y="70" width="2.50" height="336"><title>09:48:20  soba -32 / stamp -33 dBm</title></rect>
+<rect class="h" x="79.0" y="70" width="2.50" height="336"><title>09:48:21  soba -31 / stamp -33 dBm</title></rect>
+<rect class="h" x="81.5" y="70" width="2.50" height="336"><title>09:48:22  soba -31 / stamp -33 dBm</title></rect>
+<rect class="h" x="84.0" y="70" width="2.50" height="336"><title>09:48:23  soba -33 / stamp -33 dBm</title></rect>
+<rect class="h" x="86.5" y="70" width="2.50" height="336"><title>09:48:24  soba -33 / stamp -33 dBm</title></rect>
+<rect class="h" x="89.0" y="70" width="2.50" height="336"><title>09:48:25  soba -32 / stamp -33 dBm</title></rect>
+<rect class="h" x="91.4" y="70" width="2.50" height="336"><title>09:48:26  soba -32 / stamp -32 dBm</title></rect>
+<rect class="h" x="93.9" y="70" width="2.50" height="336"><title>09:48:27  soba -32 / stamp -36 dBm</title></rect>
+<rect class="h" x="96.4" y="70" width="2.50" height="336"><title>09:48:28  soba -32 / stamp -40 dBm</title></rect>
+<rect class="h" x="98.9" y="70" width="2.50" height="336"><title>09:48:29  soba -31 / stamp -36 dBm</title></rect>
+<rect class="h" x="101.4" y="70" width="2.50" height="336"><title>09:48:30  soba -34 / stamp -40 dBm</title></rect>
+<rect class="h" x="103.9" y="70" width="2.50" height="336"><title>09:48:31  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="106.4" y="70" width="2.50" height="336"><title>09:48:32  soba -42 / stamp -45 dBm</title></rect>
+<rect class="h" x="108.9" y="70" width="2.50" height="336"><title>09:48:33  soba -35 / stamp -40 dBm</title></rect>
+<rect class="h" x="111.4" y="70" width="2.50" height="336"><title>09:48:34  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="113.9" y="70" width="2.50" height="336"><title>09:48:35  soba -42 / stamp -44 dBm</title></rect>
+<rect class="h" x="116.4" y="70" width="2.50" height="336"><title>09:48:36  soba -32 / stamp -42 dBm</title></rect>
+<rect class="h" x="118.9" y="70" width="2.50" height="336"><title>09:48:37  soba -44 / stamp -37 dBm</title></rect>
+<rect class="h" x="121.4" y="70" width="2.50" height="336"><title>09:48:38  soba -40 / stamp -39 dBm</title></rect>
+<rect class="h" x="123.9" y="70" width="2.50" height="336"><title>09:48:39  soba -40 / stamp -39 dBm</title></rect>
+<rect class="h" x="126.4" y="70" width="2.50" height="336"><title>09:48:40  soba -37 / stamp -38 dBm</title></rect>
+<rect class="h" x="128.9" y="70" width="2.50" height="336"><title>09:48:41  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="131.4" y="70" width="2.50" height="336"><title>09:48:42  soba -36 / stamp -40 dBm</title></rect>
+<rect class="h" x="133.9" y="70" width="2.50" height="336"><title>09:48:43  soba -40 / stamp -48 dBm</title></rect>
+<rect class="h" x="136.4" y="70" width="2.50" height="336"><title>09:48:44  soba -38 / stamp -46 dBm</title></rect>
+<rect class="h" x="138.9" y="70" width="2.50" height="336"><title>09:48:45  soba -35 / stamp -43 dBm</title></rect>
+<rect class="h" x="141.4" y="70" width="2.50" height="336"><title>09:48:46  soba -34 / stamp -40 dBm</title></rect>
+<rect class="h" x="143.8" y="70" width="2.50" height="336"><title>09:48:47  soba -32 / stamp -42 dBm</title></rect>
+<rect class="h" x="146.3" y="70" width="2.50" height="336"><title>09:48:48  soba -36 / stamp -42 dBm</title></rect>
+<rect class="h" x="148.8" y="70" width="2.50" height="336"><title>09:48:49  soba -42 / stamp -42 dBm</title></rect>
+<rect class="h" x="151.3" y="70" width="2.50" height="336"><title>09:48:50  soba -50 / stamp -43 dBm</title></rect>
+<rect class="h" x="153.8" y="70" width="2.50" height="336"><title>09:48:51  soba -44 / stamp -40 dBm</title></rect>
+<rect class="h" x="156.3" y="70" width="2.50" height="336"><title>09:48:52  soba -46 / stamp -44 dBm</title></rect>
+<rect class="h" x="158.8" y="70" width="2.50" height="336"><title>09:48:53  soba -40 / stamp -49 dBm</title></rect>
+<rect class="h" x="161.3" y="70" width="2.50" height="336"><title>09:48:54  soba -40 / stamp -42 dBm</title></rect>
+<rect class="h" x="163.8" y="70" width="2.50" height="336"><title>09:48:55  soba -40 / stamp -38 dBm</title></rect>
+<rect class="h" x="166.3" y="70" width="2.50" height="336"><title>09:48:56  soba -38 / stamp -35 dBm</title></rect>
+<rect class="h" x="168.8" y="70" width="2.50" height="336"><title>09:48:57  soba -38 / stamp -37 dBm</title></rect>
+<rect class="h" x="171.3" y="70" width="2.50" height="336"><title>09:48:58  soba -40 / stamp -41 dBm</title></rect>
+<rect class="h" x="173.8" y="70" width="2.50" height="336"><title>09:48:59  soba -34 / stamp -46 dBm</title></rect>
+<rect class="h" x="176.3" y="70" width="2.50" height="336"><title>09:49:00  soba -36 / stamp -40 dBm</title></rect>
+<rect class="h" x="178.8" y="70" width="2.50" height="336"><title>09:49:01  soba -38 / stamp -48 dBm</title></rect>
+<rect class="h" x="181.3" y="70" width="2.50" height="336"><title>09:49:02  soba -37 / stamp -48 dBm</title></rect>
+<rect class="h" x="183.8" y="70" width="2.50" height="336"><title>09:49:03  soba -38 / stamp -39 dBm</title></rect>
+<rect class="h" x="186.3" y="70" width="2.50" height="336"><title>09:49:04  soba -40 / stamp -46 dBm</title></rect>
+<rect class="h" x="188.8" y="70" width="2.50" height="336"><title>09:49:05  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="191.3" y="70" width="2.50" height="336"><title>09:49:06  soba -34 / stamp -40 dBm</title></rect>
+<rect class="h" x="193.8" y="70" width="2.50" height="336"><title>09:49:07  soba -37 / stamp -40 dBm</title></rect>
+<rect class="h" x="196.2" y="70" width="2.50" height="336"><title>09:49:08  soba -38 / stamp -40 dBm</title></rect>
+<rect class="h" x="198.7" y="70" width="2.50" height="336"><title>09:49:09  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="201.2" y="70" width="2.50" height="336"><title>09:49:10  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="203.7" y="70" width="2.50" height="336"><title>09:49:11  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="206.2" y="70" width="2.50" height="336"><title>09:49:12  soba -40 / stamp -38 dBm</title></rect>
+<rect class="h" x="208.7" y="70" width="2.50" height="336"><title>09:49:13  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="211.2" y="70" width="2.50" height="336"><title>09:49:14  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="213.7" y="70" width="2.50" height="336"><title>09:49:15  soba -37 / stamp -38 dBm</title></rect>
+<rect class="h" x="216.2" y="70" width="2.50" height="336"><title>09:49:16  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="218.7" y="70" width="2.50" height="336"><title>09:49:17  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="221.2" y="70" width="2.50" height="336"><title>09:49:18  soba -37 / stamp -38 dBm</title></rect>
+<rect class="h" x="223.7" y="70" width="2.50" height="336"><title>09:49:19  soba -37 / stamp -35 dBm</title></rect>
+<rect class="h" x="226.2" y="70" width="2.50" height="336"><title>09:49:20  soba -34 / stamp -37 dBm</title></rect>
+<rect class="h" x="228.7" y="70" width="2.50" height="336"><title>09:49:21  soba -34 / stamp -38 dBm</title></rect>
+<rect class="h" x="231.2" y="70" width="2.50" height="336"><title>09:49:22  soba -37 / stamp -38 dBm</title></rect>
+<rect class="h" x="233.7" y="70" width="2.50" height="336"><title>09:49:23  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="236.2" y="70" width="2.50" height="336"><title>09:49:24  soba -36 / stamp -37 dBm</title></rect>
+<rect class="h" x="238.7" y="70" width="2.50" height="336"><title>09:49:25  soba -40 / stamp -39 dBm</title></rect>
+<rect class="h" x="241.2" y="70" width="2.50" height="336"><title>09:49:26  soba -35 / stamp -37 dBm</title></rect>
+<rect class="h" x="243.7" y="70" width="2.50" height="336"><title>09:49:27  soba -36 / stamp -37 dBm</title></rect>
+<rect class="h" x="246.2" y="70" width="2.50" height="336"><title>09:49:28  soba -39 / stamp -38 dBm</title></rect>
+<rect class="h" x="248.6" y="70" width="2.50" height="336"><title>09:49:29  soba -37 / stamp -36 dBm</title></rect>
+<rect class="h" x="251.1" y="70" width="2.50" height="336"><title>09:49:30  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="253.6" y="70" width="2.50" height="336"><title>09:49:31  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="256.1" y="70" width="2.50" height="336"><title>09:49:32  soba -34 / stamp -39 dBm</title></rect>
+<rect class="h" x="258.6" y="70" width="2.50" height="336"><title>09:49:33  soba -34 / stamp -39 dBm</title></rect>
+<rect class="h" x="261.1" y="70" width="2.50" height="336"><title>09:49:34  soba -36 / stamp -39 dBm</title></rect>
+<rect class="h" x="263.6" y="70" width="2.50" height="336"><title>09:49:35  soba -35 / stamp -38 dBm</title></rect>
+<rect class="h" x="266.1" y="70" width="2.50" height="336"><title>09:49:36  soba -36 / stamp -39 dBm</title></rect>
+<rect class="h" x="268.6" y="70" width="2.50" height="336"><title>09:49:37  soba -33 / stamp -36 dBm</title></rect>
+<rect class="h" x="271.1" y="70" width="2.50" height="336"><title>09:49:38  soba -38 / stamp -38 dBm</title></rect>
+<rect class="h" x="273.6" y="70" width="2.50" height="336"><title>09:49:39  soba -36 / stamp -36 dBm</title></rect>
+<rect class="h" x="276.1" y="70" width="2.50" height="336"><title>09:49:40  soba -34 / stamp -37 dBm</title></rect>
+<rect class="h" x="278.6" y="70" width="2.50" height="336"><title>09:49:41  soba -36 / stamp -35 dBm</title></rect>
+<rect class="h" x="281.1" y="70" width="2.50" height="336"><title>09:49:42  soba -35 / stamp -36 dBm</title></rect>
+<rect class="h" x="283.6" y="70" width="2.50" height="336"><title>09:49:43  soba -36 / stamp -36 dBm</title></rect>
+<rect class="h" x="286.1" y="70" width="2.50" height="336"><title>09:49:44  soba -36 / stamp -37 dBm</title></rect>
+<rect class="h" x="288.6" y="70" width="2.50" height="336"><title>09:49:45  soba -36 / stamp -36 dBm</title></rect>
+<rect class="h" x="291.1" y="70" width="2.50" height="336"><title>09:49:46  soba -35 / stamp -38 dBm</title></rect>
+<rect class="h" x="293.6" y="70" width="2.50" height="336"><title>09:49:47  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="296.1" y="70" width="2.50" height="336"><title>09:49:48  soba -34 / stamp -38 dBm</title></rect>
+<rect class="h" x="298.6" y="70" width="2.50" height="336"><title>09:49:49  soba -38 / stamp -35 dBm</title></rect>
+<rect class="h" x="301.0" y="70" width="2.50" height="336"><title>09:49:50  soba -36 / stamp -37 dBm</title></rect>
+<rect class="h" x="303.5" y="70" width="2.50" height="336"><title>09:49:51  soba -38 / stamp -35 dBm</title></rect>
+<rect class="h" x="306.0" y="70" width="2.50" height="336"><title>09:49:52  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="308.5" y="70" width="2.50" height="336"><title>09:49:53  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="311.0" y="70" width="2.50" height="336"><title>09:49:54  soba -36 / stamp -39 dBm</title></rect>
+<rect class="h" x="313.5" y="70" width="2.50" height="336"><title>09:49:55  soba -36 / stamp -38 dBm</title></rect>
+<rect class="h" x="316.0" y="70" width="2.50" height="336"><title>09:49:56  soba -35 / stamp -39 dBm</title></rect>
+<rect class="h" x="318.5" y="70" width="2.50" height="336"><title>09:49:57  soba -35 / stamp -39 dBm</title></rect>
+<rect class="h" x="321.0" y="70" width="2.50" height="336"><title>09:49:58  soba -36 / stamp -39 dBm</title></rect>
+<rect class="h" x="323.5" y="70" width="2.50" height="336"><title>09:49:59  soba -37 / stamp -38 dBm</title></rect>
+<rect class="h" x="326.0" y="70" width="2.50" height="336"><title>09:50:00  soba -36 / stamp -48 dBm</title></rect>
+<rect class="h" x="328.5" y="70" width="2.50" height="336"><title>09:50:01  soba -53 / stamp -71 dBm</title></rect>
+<rect class="h" x="331.0" y="70" width="2.50" height="336"><title>09:50:02  soba -46 / stamp -71 dBm</title></rect>
+<rect class="h" x="333.5" y="70" width="2.50" height="336"><title>09:50:03  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="336.0" y="70" width="2.50" height="336"><title>09:50:04  soba -47 / stamp -73 dBm</title></rect>
+<rect class="h" x="338.5" y="70" width="2.50" height="336"><title>09:50:05  soba -44 / stamp -74 dBm</title></rect>
+<rect class="h" x="341.0" y="70" width="2.50" height="336"><title>09:50:06  soba -44 / stamp -72 dBm</title></rect>
+<rect class="h" x="343.5" y="70" width="2.50" height="336"><title>09:50:07  soba -48 / stamp -71 dBm</title></rect>
+<rect class="h" x="346.0" y="70" width="2.50" height="336"><title>09:50:08  soba -46 / stamp -72 dBm</title></rect>
+<rect class="h" x="348.5" y="70" width="2.50" height="336"><title>09:50:09  soba -48 / stamp -73 dBm</title></rect>
+<rect class="h" x="351.0" y="70" width="2.50" height="336"><title>09:50:10  soba -48 / stamp -50 dBm</title></rect>
+<rect class="h" x="353.4" y="70" width="2.50" height="336"><title>09:50:11  soba -48 / stamp -69 dBm</title></rect>
+<rect class="h" x="355.9" y="70" width="2.50" height="336"><title>09:50:12  soba -49 / stamp -72 dBm</title></rect>
+<rect class="h" x="358.4" y="70" width="2.50" height="336"><title>09:50:13  soba -49 / stamp -68 dBm</title></rect>
+<rect class="h" x="360.9" y="70" width="2.50" height="336"><title>09:50:14  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="363.4" y="70" width="2.50" height="336"><title>09:50:15  soba -52 / stamp -72 dBm</title></rect>
+<rect class="h" x="365.9" y="70" width="2.50" height="336"><title>09:50:16  soba -50 / stamp -71 dBm</title></rect>
+<rect class="h" x="368.4" y="70" width="2.50" height="336"><title>09:50:17  soba -47 / stamp -74 dBm</title></rect>
+<rect class="h" x="370.9" y="70" width="2.50" height="336"><title>09:50:18  soba -50 / stamp -52 dBm</title></rect>
+<rect class="h" x="373.4" y="70" width="2.50" height="336"><title>09:50:19  soba -47 / stamp -50 dBm</title></rect>
+<rect class="h" x="375.9" y="70" width="2.50" height="336"><title>09:50:20  soba -50 / stamp -73 dBm</title></rect>
+<rect class="h" x="378.4" y="70" width="2.50" height="336"><title>09:50:21  soba -49 / stamp -60 dBm</title></rect>
+<rect class="h" x="380.9" y="70" width="2.50" height="336"><title>09:50:22  soba -50 / stamp -70 dBm</title></rect>
+<rect class="h" x="383.4" y="70" width="2.50" height="336"><title>09:50:23  soba -49 / stamp -70 dBm</title></rect>
+<rect class="h" x="385.9" y="70" width="2.50" height="336"><title>09:50:24  soba -49 / stamp -70 dBm</title></rect>
+<rect class="h" x="388.4" y="70" width="2.50" height="336"><title>09:50:25  soba -49 / stamp -61 dBm</title></rect>
+<rect class="h" x="390.9" y="70" width="2.50" height="336"><title>09:50:26  soba -47 / stamp -74 dBm</title></rect>
+<rect class="h" x="393.4" y="70" width="2.50" height="336"><title>09:50:27  soba -47 / stamp -70 dBm</title></rect>
+<rect class="h" x="395.9" y="70" width="2.50" height="336"><title>09:50:28  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="398.4" y="70" width="2.50" height="336"><title>09:50:29  soba -50 / stamp -71 dBm</title></rect>
+<rect class="h" x="400.9" y="70" width="2.50" height="336"><title>09:50:30  soba -50 / stamp -52 dBm</title></rect>
+<rect class="h" x="403.4" y="70" width="2.50" height="336"><title>09:50:31  soba -48 / stamp -72 dBm</title></rect>
+<rect class="h" x="405.8" y="70" width="2.50" height="336"><title>09:50:32  soba -50 / stamp -69 dBm</title></rect>
+<rect class="h" x="408.3" y="70" width="2.50" height="336"><title>09:50:33  soba -48 / stamp -72 dBm</title></rect>
+<rect class="h" x="410.8" y="70" width="2.50" height="336"><title>09:50:34  soba -50 / stamp -74 dBm</title></rect>
+<rect class="h" x="413.3" y="70" width="2.50" height="336"><title>09:50:35  soba -47 / stamp -70 dBm</title></rect>
+<rect class="h" x="415.8" y="70" width="2.50" height="336"><title>09:50:36  soba -50 / stamp -68 dBm</title></rect>
+<rect class="h" x="418.3" y="70" width="2.50" height="336"><title>09:50:37  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="420.8" y="70" width="2.50" height="336"><title>09:50:38  soba -46 / stamp -74 dBm</title></rect>
+<rect class="h" x="423.3" y="70" width="2.50" height="336"><title>09:50:39  soba -50 / stamp -69 dBm</title></rect>
+<rect class="h" x="425.8" y="70" width="2.50" height="336"><title>09:50:40  soba -46 / stamp -70 dBm</title></rect>
+<rect class="h" x="428.3" y="70" width="2.50" height="336"><title>09:50:41  soba -50 / stamp -70 dBm</title></rect>
+<rect class="h" x="430.8" y="70" width="2.50" height="336"><title>09:50:42  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="433.3" y="70" width="2.50" height="336"><title>09:50:43  soba -49 / stamp -62 dBm</title></rect>
+<rect class="h" x="435.8" y="70" width="2.50" height="336"><title>09:50:44  soba -48 / stamp -50 dBm</title></rect>
+<rect class="h" x="438.3" y="70" width="2.50" height="336"><title>09:50:45  soba -46 / stamp -72 dBm</title></rect>
+<rect class="h" x="440.8" y="70" width="2.50" height="336"><title>09:50:46  soba -46 / stamp -72 dBm</title></rect>
+<rect class="h" x="443.3" y="70" width="2.50" height="336"><title>09:50:47  soba -52 / stamp -72 dBm</title></rect>
+<rect class="h" x="445.8" y="70" width="2.50" height="336"><title>09:50:48  soba -50 / stamp -70 dBm</title></rect>
+<rect class="h" x="448.3" y="70" width="2.50" height="336"><title>09:50:49  soba -51 / stamp -70 dBm</title></rect>
+<rect class="h" x="450.8" y="70" width="2.50" height="336"><title>09:50:50  soba -48 / stamp -72 dBm</title></rect>
+<rect class="h" x="453.3" y="70" width="2.50" height="336"><title>09:50:51  soba -50 / stamp -58 dBm</title></rect>
+<rect class="h" x="455.8" y="70" width="2.50" height="336"><title>09:50:52  soba -48 / stamp -72 dBm</title></rect>
+<rect class="h" x="458.2" y="70" width="2.50" height="336"><title>09:50:53  soba -45 / stamp -58 dBm</title></rect>
+<rect class="h" x="460.7" y="70" width="2.50" height="336"><title>09:50:54  soba -46 / stamp -72 dBm</title></rect>
+<rect class="h" x="463.2" y="70" width="2.50" height="336"><title>09:50:55  soba -60 / stamp -68 dBm</title></rect>
+<rect class="h" x="465.7" y="70" width="2.50" height="336"><title>09:50:56  soba -48 / stamp -68 dBm</title></rect>
+<rect class="h" x="468.2" y="70" width="2.50" height="336"><title>09:50:57  soba -48 / stamp -60 dBm</title></rect>
+<rect class="h" x="470.7" y="70" width="2.50" height="336"><title>09:50:58  soba -46 / stamp -68 dBm</title></rect>
+<rect class="h" x="473.2" y="70" width="2.50" height="336"><title>09:50:59  soba -45 / stamp -59 dBm</title></rect>
+<rect class="h" x="475.7" y="70" width="2.50" height="336"><title>09:51:00  soba -50 / stamp -50 dBm</title></rect>
+<rect class="h" x="478.2" y="70" width="2.50" height="336"><title>09:51:01  soba -36 / stamp -46 dBm</title></rect>
+<rect class="h" x="480.7" y="70" width="2.50" height="336"><title>09:51:02  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="483.2" y="70" width="2.50" height="336"><title>09:51:03  soba -38 / stamp -44 dBm</title></rect>
+<rect class="h" x="485.7" y="70" width="2.50" height="336"><title>09:51:04  soba -36 / stamp -43 dBm</title></rect>
+<rect class="h" x="488.2" y="70" width="2.50" height="336"><title>09:51:05  soba -36 / stamp -44 dBm</title></rect>
+<rect class="h" x="490.7" y="70" width="2.50" height="336"><title>09:51:06  soba -38 / stamp -45 dBm</title></rect>
+<rect class="h" x="493.2" y="70" width="2.50" height="336"><title>09:51:07  soba -35 / stamp -46 dBm</title></rect>
+<rect class="h" x="495.7" y="70" width="2.50" height="336"><title>09:51:08  soba -36 / stamp -45 dBm</title></rect>
+<rect class="h" x="498.2" y="70" width="2.50" height="336"><title>09:51:09  soba -35 / stamp -44 dBm</title></rect>
+<rect class="h" x="500.7" y="70" width="2.50" height="336"><title>09:51:10  soba -37 / stamp -44 dBm</title></rect>
+<rect class="h" x="503.2" y="70" width="2.50" height="336"><title>09:51:11  soba -37 / stamp -44 dBm</title></rect>
+<rect class="h" x="505.7" y="70" width="2.50" height="336"><title>09:51:12  soba -35 / stamp -46 dBm</title></rect>
+<rect class="h" x="508.2" y="70" width="2.50" height="336"><title>09:51:13  soba -35 / stamp -44 dBm</title></rect>
+<rect class="h" x="510.6" y="70" width="2.50" height="336"><title>09:51:14  soba -35 / stamp -45 dBm</title></rect>
+<rect class="h" x="513.1" y="70" width="2.50" height="336"><title>09:51:15  soba -35 / stamp -46 dBm</title></rect>
+<rect class="h" x="515.6" y="70" width="2.50" height="336"><title>09:51:16  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="518.1" y="70" width="2.50" height="336"><title>09:51:17  soba -35 / stamp -45 dBm</title></rect>
+<rect class="h" x="520.6" y="70" width="2.50" height="336"><title>09:51:18  soba -35 / stamp -44 dBm</title></rect>
+<rect class="h" x="523.1" y="70" width="2.50" height="336"><title>09:51:19  soba -35 / stamp -44 dBm</title></rect>
+<rect class="h" x="525.6" y="70" width="2.50" height="336"><title>09:51:20  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="528.1" y="70" width="2.50" height="336"><title>09:51:21  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="530.6" y="70" width="2.50" height="336"><title>09:51:22  soba -35 / stamp -45 dBm</title></rect>
+<rect class="h" x="533.1" y="70" width="2.50" height="336"><title>09:51:23  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="535.6" y="70" width="2.50" height="336"><title>09:51:24  soba -34 / stamp -44 dBm</title></rect>
+<rect class="h" x="538.1" y="70" width="2.50" height="336"><title>09:51:25  soba -35 / stamp -44 dBm</title></rect>
+<rect class="h" x="540.6" y="70" width="2.50" height="336"><title>09:51:26  soba -38 / stamp -44 dBm</title></rect>
+<rect class="h" x="543.1" y="70" width="2.50" height="336"><title>09:51:27  soba -36 / stamp -46 dBm</title></rect>
+<rect class="h" x="545.6" y="70" width="2.50" height="336"><title>09:51:28  soba -35 / stamp -46 dBm</title></rect>
+<rect class="h" x="548.1" y="70" width="2.50" height="336"><title>09:51:29  soba -35 / stamp -44 dBm</title></rect>
+<rect class="h" x="550.6" y="70" width="2.50" height="336"><title>09:51:30  soba -36 / stamp -43 dBm</title></rect>
+<rect class="h" x="553.1" y="70" width="2.50" height="336"><title>09:51:31  soba -36 / stamp -45 dBm</title></rect>
+<rect class="h" x="555.6" y="70" width="2.50" height="336"><title>09:51:32  soba -34 / stamp -45 dBm</title></rect>
+<rect class="h" x="558.1" y="70" width="2.50" height="336"><title>09:51:33  soba -34 / stamp -45 dBm</title></rect>
+<rect class="h" x="560.6" y="70" width="2.50" height="336"><title>09:51:34  soba -36 / stamp -45 dBm</title></rect>
+<rect class="h" x="563.0" y="70" width="2.50" height="336"><title>09:51:35  soba -35 / stamp -45 dBm</title></rect>
+<rect class="h" x="565.5" y="70" width="2.50" height="336"><title>09:51:36  soba -38 / stamp -42 dBm</title></rect>
+<rect class="h" x="568.0" y="70" width="2.50" height="336"><title>09:51:37  soba -46 / stamp -68 dBm</title></rect>
+<rect class="h" x="570.5" y="70" width="2.50" height="336"><title>09:51:38  soba -48 / stamp -70 dBm</title></rect>
+<rect class="h" x="573.0" y="70" width="2.50" height="336"><title>09:51:39  soba -47 / stamp -72 dBm</title></rect>
+<rect class="h" x="575.5" y="70" width="2.50" height="336"><title>09:51:40  soba -52 / stamp -72 dBm</title></rect>
+<rect class="h" x="578.0" y="70" width="2.50" height="336"><title>09:51:41  soba -52 / stamp -72 dBm</title></rect>
+<rect class="h" x="580.5" y="70" width="2.50" height="336"><title>09:51:42  soba -48 / stamp -73 dBm</title></rect>
+<rect class="h" x="583.0" y="70" width="2.50" height="336"><title>09:51:43  soba -50 / stamp -74 dBm</title></rect>
+<rect class="h" x="585.5" y="70" width="2.50" height="336"><title>09:51:44  soba -44 / stamp -70 dBm</title></rect>
+<rect class="h" x="588.0" y="70" width="2.50" height="336"><title>09:51:45  soba -46 / stamp -70 dBm</title></rect>
+<rect class="h" x="590.5" y="70" width="2.50" height="336"><title>09:51:46  soba -51 / stamp -72 dBm</title></rect>
+<rect class="h" x="593.0" y="70" width="2.50" height="336"><title>09:51:47  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="595.5" y="70" width="2.50" height="336"><title>09:51:48  soba -46 / stamp -73 dBm</title></rect>
+<rect class="h" x="598.0" y="70" width="2.50" height="336"><title>09:51:49  soba -45 / stamp -73 dBm</title></rect>
+<rect class="h" x="600.5" y="70" width="2.50" height="336"><title>09:51:50  soba -46 / stamp -72 dBm</title></rect>
+<rect class="h" x="603.0" y="70" width="2.50" height="336"><title>09:51:51  soba -48 / stamp -71 dBm</title></rect>
+<rect class="h" x="605.5" y="70" width="2.50" height="336"><title>09:51:52  soba -46 / stamp -74 dBm</title></rect>
+<rect class="h" x="608.0" y="70" width="2.50" height="336"><title>09:51:53  soba -51 / stamp -71 dBm</title></rect>
+<rect class="h" x="610.5" y="70" width="2.50" height="336"><title>09:51:54  soba -52 / stamp -74 dBm</title></rect>
+<rect class="h" x="613.0" y="70" width="2.50" height="336"><title>09:51:55  soba -46 / stamp -73 dBm</title></rect>
+<rect class="h" x="615.4" y="70" width="2.50" height="336"><title>09:51:56  soba -52 / stamp -72 dBm</title></rect>
+<rect class="h" x="617.9" y="70" width="2.50" height="336"><title>09:51:57  soba -46 / stamp -71 dBm</title></rect>
+<rect class="h" x="620.4" y="70" width="2.50" height="336"><title>09:51:58  soba -46 / stamp -73 dBm</title></rect>
+<rect class="h" x="622.9" y="70" width="2.50" height="336"><title>09:51:59  soba -46 / stamp -72 dBm</title></rect>
+<rect class="h" x="625.4" y="70" width="2.50" height="336"><title>09:52:00  soba -46 / stamp -71 dBm</title></rect>
+<rect class="h" x="627.9" y="70" width="2.50" height="336"><title>09:52:01  soba -51 / stamp -73 dBm</title></rect>
+<rect class="h" x="630.4" y="70" width="2.50" height="336"><title>09:52:02  soba -48 / stamp -71 dBm</title></rect>
+<rect class="h" x="632.9" y="70" width="2.50" height="336"><title>09:52:03  soba -48 / stamp -72 dBm</title></rect>
+<rect class="h" x="635.4" y="70" width="2.50" height="336"><title>09:52:04  soba -52 / stamp -70 dBm</title></rect>
+<rect class="h" x="637.9" y="70" width="2.50" height="336"><title>09:52:05  soba -48 / stamp -71 dBm</title></rect>
+<rect class="h" x="640.4" y="70" width="2.50" height="336"><title>09:52:06  soba -48 / stamp -70 dBm</title></rect>
+<rect class="h" x="642.9" y="70" width="2.50" height="336"><title>09:52:07  soba -51 / stamp -72 dBm</title></rect>
+<rect class="h" x="645.4" y="70" width="2.50" height="336"><title>09:52:08  soba -47 / stamp -74 dBm</title></rect>
+<rect class="h" x="647.9" y="70" width="2.50" height="336"><title>09:52:09  soba -52 / stamp -73 dBm</title></rect>
+<rect class="h" x="650.4" y="70" width="2.50" height="336"><title>09:52:10  soba -47 / stamp -74 dBm</title></rect>
+<rect class="h" x="652.9" y="70" width="2.50" height="336"><title>09:52:11  soba -56 / stamp -73 dBm</title></rect>
+<rect class="h" x="655.4" y="70" width="2.50" height="336"><title>09:52:12  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="657.9" y="70" width="2.50" height="336"><title>09:52:13  soba -50 / stamp -72 dBm</title></rect>
+<rect class="h" x="660.4" y="70" width="2.50" height="336"><title>09:52:14  soba -48 / stamp -70 dBm</title></rect>
+<rect class="h" x="662.9" y="70" width="2.50" height="336"><title>09:52:15  soba -42 / stamp -70 dBm</title></rect>
+<rect class="h" x="665.4" y="70" width="2.50" height="336"><title>09:52:16  soba -48 / stamp -50 dBm</title></rect>
+<rect class="h" x="667.8" y="70" width="2.50" height="336"><title>09:52:17  soba -51 / stamp -59 dBm</title></rect>
+<rect class="h" x="670.3" y="70" width="2.50" height="336"><title>09:52:18  soba -52 / stamp -63 dBm</title></rect>
+<rect class="h" x="672.8" y="70" width="2.50" height="336"><title>09:52:19  soba -50 / stamp -58 dBm</title></rect>
+<rect class="h" x="675.3" y="70" width="2.50" height="336"><title>09:52:20  soba -50 / stamp -68 dBm</title></rect>
+<rect class="h" x="677.8" y="70" width="2.50" height="336"><title>09:52:21  soba -52 / stamp -49 dBm</title></rect>
+<rect class="h" x="680.3" y="70" width="2.50" height="336"><title>09:52:22  soba -50 / stamp -70 dBm</title></rect>
+<rect class="h" x="682.8" y="70" width="2.50" height="336"><title>09:52:23  soba -50 / stamp -49 dBm</title></rect>
+<rect class="h" x="685.3" y="70" width="2.50" height="336"><title>09:52:24  soba -50 / stamp -70 dBm</title></rect>
+<rect class="h" x="687.8" y="70" width="2.50" height="336"><title>09:52:25  soba -50 / stamp -68 dBm</title></rect>
+<rect class="h" x="690.3" y="70" width="2.50" height="336"><title>09:52:26  soba -50 / stamp -49 dBm</title></rect>
+<rect class="h" x="692.8" y="70" width="2.50" height="336"><title>09:52:27  soba -51 / stamp -71 dBm</title></rect>
+<rect class="h" x="695.3" y="70" width="2.50" height="336"><title>09:52:28  soba -50 / stamp -60 dBm</title></rect>
+<rect class="h" x="697.8" y="70" width="2.50" height="336"><title>09:52:29  soba -51 / stamp -70 dBm</title></rect>
+<rect class="h" x="700.3" y="70" width="2.50" height="336"><title>09:52:30  soba -50 / stamp -48 dBm</title></rect>
+<rect class="h" x="702.8" y="70" width="2.50" height="336"><title>09:52:31  soba -50 / stamp -52 dBm</title></rect>
+<rect class="h" x="705.3" y="70" width="2.50" height="336"><title>09:52:32  soba -52 / stamp -60 dBm</title></rect>
+<rect class="h" x="707.8" y="70" width="2.50" height="336"><title>09:52:33  soba -52 / stamp -69 dBm</title></rect>
+<rect class="h" x="710.3" y="70" width="2.50" height="336"><title>09:52:34  soba -56 / stamp -74 dBm</title></rect>
+<rect class="h" x="712.8" y="70" width="2.50" height="336"><title>09:52:35  soba -55 / stamp -75 dBm</title></rect>
+<rect class="h" x="715.3" y="70" width="2.50" height="336"><title>09:52:36  soba -58 / stamp -76 dBm</title></rect>
+<rect class="h" x="717.8" y="70" width="2.50" height="336"><title>09:52:37  soba -56 / stamp -78 dBm</title></rect>
+<rect class="h" x="720.2" y="70" width="2.50" height="336"><title>09:52:38  soba -57 / stamp -81 dBm</title></rect>
+<rect class="h" x="722.7" y="70" width="2.50" height="336"><title>09:52:39  soba -68 / stamp -83 dBm</title></rect>
+<rect class="h" x="725.2" y="70" width="2.50" height="336"><title>09:52:40  soba -65 / stamp -91 dBm</title></rect>
+<rect class="h" x="727.7" y="70" width="2.50" height="336"><title>09:52:41  soba -62 / stamp -91 dBm</title></rect>
+<rect class="h" x="730.2" y="70" width="2.50" height="336"><title>09:52:42  soba -61 / stamp -88 dBm</title></rect>
+<rect class="h" x="732.7" y="70" width="2.50" height="336"><title>09:52:43  soba -68 / stamp -90 dBm</title></rect>
+<rect class="h" x="735.2" y="70" width="2.50" height="336"><title>09:52:44  soba -68 / stamp -88 dBm</title></rect>
+<rect class="h" x="737.7" y="70" width="2.50" height="336"><title>09:52:45  soba -66 / stamp -84 dBm</title></rect>
+<rect class="h" x="740.2" y="70" width="2.50" height="336"><title>09:52:46  soba -66 / stamp -84 dBm</title></rect>
+<rect class="h" x="742.7" y="70" width="2.50" height="336"><title>09:52:47  soba -62 / stamp -86 dBm</title></rect>
+<rect class="h" x="745.2" y="70" width="2.50" height="336"><title>09:52:48  soba -64 / stamp -90 dBm</title></rect>
+<rect class="h" x="747.7" y="70" width="2.50" height="336"><title>09:52:49  soba -67 / stamp -89 dBm</title></rect>
+<rect class="h" x="750.2" y="70" width="2.50" height="336"><title>09:52:50  soba -71 / stamp -92 dBm</title></rect>
+<rect class="h" x="752.7" y="70" width="2.50" height="336"><title>09:52:51  soba -68 / stamp -89 dBm</title></rect>
+<rect class="h" x="755.2" y="70" width="2.50" height="336"><title>09:52:52  soba -69 / stamp -91 dBm</title></rect>
+<rect class="h" x="757.7" y="70" width="2.50" height="336"><title>09:52:53  soba -75 / stamp -91 dBm</title></rect>
+<rect class="h" x="760.2" y="70" width="2.50" height="336"><title>09:52:54  soba -75 / stamp -94 dBm</title></rect>
+<rect class="h" x="762.7" y="70" width="2.50" height="336"><title>09:52:55  soba -66 / stamp -88 dBm</title></rect>
+<rect class="h" x="765.2" y="70" width="2.50" height="336"><title>09:52:56  soba -67 / stamp -88 dBm</title></rect>
+<rect class="h" x="767.7" y="70" width="2.50" height="336"><title>09:52:57  soba -64 / stamp -88 dBm</title></rect>
+<rect class="h" x="770.2" y="70" width="2.50" height="336"><title>09:52:58  soba -71 / stamp -89 dBm</title></rect>
+<rect class="h" x="772.6" y="70" width="2.50" height="336"><title>09:52:59  soba -70 / stamp -88 dBm</title></rect>
+<rect class="h" x="775.1" y="70" width="2.50" height="336"><title>09:53:00  soba -66 / stamp -86 dBm</title></rect>
+<rect class="h" x="777.6" y="70" width="2.50" height="336"><title>09:53:01  soba -64 / stamp -84 dBm</title></rect>
+<rect class="h" x="780.1" y="70" width="2.50" height="336"><title>09:53:02  soba -66 / stamp -86 dBm</title></rect>
+<rect class="h" x="782.6" y="70" width="2.50" height="336"><title>09:53:03  soba -57 / stamp -78 dBm</title></rect>
+<rect class="h" x="785.1" y="70" width="2.50" height="336"><title>09:53:04  soba -56 / stamp -72 dBm</title></rect>
+<rect class="h" x="787.6" y="70" width="2.50" height="336"><title>09:53:05  soba -52 / stamp -71 dBm</title></rect>
+<rect class="h" x="790.1" y="70" width="2.50" height="336"><title>09:53:06  soba -48 / stamp -52 dBm</title></rect>
+<rect class="h" x="792.6" y="70" width="2.50" height="336"><title>09:53:07  soba -39 / stamp -48 dBm</title></rect>
+<rect class="h" x="795.1" y="70" width="2.50" height="336"><title>09:53:08  soba -42 / stamp -42 dBm</title></rect>
+<rect class="h" x="797.6" y="70" width="2.50" height="336"><title>09:53:09  soba -32 / stamp -42 dBm</title></rect>
+<rect class="h" x="800.1" y="70" width="2.50" height="336"><title>09:53:10  soba -33 / stamp -41 dBm</title></rect>
+<rect class="h" x="802.6" y="70" width="2.50" height="336"><title>09:53:11  soba -32 / stamp -38 dBm</title></rect>
+<rect class="h" x="805.1" y="70" width="2.50" height="336"><title>09:53:12  soba -34 / stamp -40 dBm</title></rect>
+<rect class="h" x="807.6" y="70" width="2.50" height="336"><title>09:53:13  soba -33 / stamp -39 dBm</title></rect>
+<rect class="h" x="810.1" y="70" width="2.50" height="336"><title>09:53:14  soba -32 / stamp -40 dBm</title></rect>
+<rect class="h" x="812.6" y="70" width="2.50" height="336"><title>09:53:15  soba -32 / stamp -40 dBm</title></rect>
+<rect class="h" x="815.1" y="70" width="2.50" height="336"><title>09:53:16  soba -32 / stamp -40 dBm</title></rect>
+<rect class="h" x="817.6" y="70" width="2.50" height="336"><title>09:53:17  soba -33 / stamp -40 dBm</title></rect>
+<rect class="h" x="820.1" y="70" width="2.50" height="336"><title>09:53:18  soba -32 / stamp -41 dBm</title></rect>
+<rect class="h" x="822.6" y="70" width="2.50" height="336"><title>09:53:19  soba -32 / stamp -38 dBm</title></rect>
+<rect class="h" x="825.0" y="70" width="2.50" height="336"><title>09:53:20  soba -33 / stamp -40 dBm</title></rect>
+<rect class="h" x="827.5" y="70" width="2.50" height="336"><title>09:53:21  soba -32 / stamp -38 dBm</title></rect>
+<rect class="h" x="830.0" y="70" width="2.50" height="336"><title>09:53:22  soba -34 / stamp -36 dBm</title></rect>
+<rect class="h" x="832.5" y="70" width="2.50" height="336"><title>09:53:23  soba -33 / stamp -41 dBm</title></rect>
+<rect class="h" x="835.0" y="70" width="2.50" height="336"><title>09:53:24  soba -34 / stamp -39 dBm</title></rect>
+<rect class="h" x="837.5" y="70" width="2.50" height="336"><title>09:53:25  soba -33 / stamp -40 dBm</title></rect>
+<rect class="h" x="840.0" y="70" width="2.50" height="336"><title>09:53:26  soba -34 / stamp -40 dBm</title></rect>
+<rect class="h" x="842.5" y="70" width="2.50" height="336"><title>09:53:27  soba -33 / stamp -39 dBm</title></rect>
+<rect class="h" x="845.0" y="70" width="2.50" height="336"><title>09:53:28  soba -33 / stamp -40 dBm</title></rect>
+<rect class="h" x="847.5" y="70" width="2.50" height="336"><title>09:53:29  soba -34 / stamp -40 dBm</title></rect>
+</svg>

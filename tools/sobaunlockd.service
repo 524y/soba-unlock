@@ -1,0 +1,18 @@
+# systemd user unit: starts with the Plasma session (needs WAYLAND_DISPLAY for kscreen-doctor).
+# Install: systemctl --user link ~/work/sobaunlock/tools/sobaunlockd.service
+#          systemctl --user enable --now sobaunlockd
+# Log:     journalctl --user -u sobaunlockd -f   (raw serial lines: logs/sobaunlockd-YYYYMMDD.log)
+[Unit]
+Description=soba unlock: lock/unlock by phone distance
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+WorkingDirectory=%h/work/sobaunlock
+# pyserial lives in the ESP-IDF python venv (system python3 lacks it)
+ExecStart=%h/.espressif/python_env/idf6.1_py3.14_env/bin/python -u tools/sobaunlockd.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
