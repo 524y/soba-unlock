@@ -9,6 +9,8 @@
  * Native USB (usb.c) is also a boot keyboard that never types; while the PC is suspended, if the phone
  * was far (disconnected or 2s median < WAKE_RSSI) and then comes closer than WAKE_RSSI, it remote-wakes the PC
  * (E,<ms>,wake,<med>,<ok>). Suspending with the phone on the desk therefore does not wake immediately.
+ * No wake for WAKE_HOLD_MS after the bus suspends (S3 and S5 look the same here), so coming back for
+ * something forgotten after shutting down does not power the PC on.
  *
  * Status LED (WS2812 on CONFIG_SOBA_LED_GPIO, driven like remkm): white = booting, magenta blink = passkey
  * pairing, off = not connected, connected: green = desk (>-55) / blue = between / red = away
@@ -47,6 +49,7 @@
 #define MED_N           20   /* 2s of 100ms samples */
 #define LED_N           10   /* LED uses the last 1s */
 #define WAKE_RSSI       (-75)
+#define WAKE_HOLD_MS    (120LL * 60 * 1000)  /* no wake this long after the PC suspends / powers off */
 
 static const char *TAG = "sobaunlock";
 static volatile uint16_t s_conn = BLE_HS_CONN_HANDLE_NONE;
@@ -281,7 +284,8 @@ static void rssi_task(void *p)
 {
     int8_t win[MED_N];
     int n = 0, pos = 0;
-    bool armed = false;  /* phone was far since the PC suspended */
+    bool armed = false;  /* phone was far since the PC suspended (and the hold passed) */
+    long long susp_at = -1;  /* when the bus suspended, -1 while not suspended */
     long long last_params = 0;
     for (;;) {
         uint16_t h = s_conn;
@@ -307,6 +311,12 @@ static void rssi_task(void *p)
         int med = n == MED_N ? median(win, n) : 0;
         if (!pusb_suspended()) {
             armed = false;
+            susp_at = -1;
+        } else if (susp_at < 0) {
+            susp_at = now_ms();
+            emit("E,%lld,suspend", susp_at);
+        } else if (now_ms() - susp_at < WAKE_HOLD_MS) {
+            /* hold: do not arm */
         } else if (h == BLE_HS_CONN_HANDLE_NONE || (n == MED_N && med < WAKE_RSSI)) {
             armed = true;
         } else if (armed && n == MED_N && med > WAKE_RSSI) {

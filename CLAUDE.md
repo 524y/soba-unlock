@@ -31,3 +31,15 @@ idf.py -p /dev/serial/by-id/usb-1a86_USB_Single_Serial_<シリアル>-if00 flash
 - コードは最小・シンプルに。PoC のうちは汎用化しない。
 - unlock 関連は安全側に倒す（誤 unlock より誤 lock のほうがまし）。
 - 計測の生ログは `logs/`（git 管理外）、結論は docs/experiments/ に要約して残す。
+
+## 公開リポジトリ（github.com/524y/soba-unlock）
+- 開発はこのリポジトリ（非公開、全履歴）で行い、公開リポジトリ `~/work/soba-unlock` には必要なときにファイルの差分だけを反映する（履歴は反映しない）。
+- 追跡するファイルには、BLE・Wi-Fi の MAC アドレス、USB シリアル番号、IP アドレス、メールアドレスを書かない（`<MAC>`、`<シリアル>` と書く。値は `logs/` や `~/.config/sobaunlock/` に置く）。
+- 反映の手順（push はユーザーの確認後）：
+  ```sh
+  cd ~/work/soba-unlock
+  git rm -rq . && git -C ~/work/sobaunlock archive HEAD | tar -x
+  git add -A && git diff --cached --stat
+  git grep -nIiE '([0-9a-f]{2}:){5}[0-9a-f]{2}|[0-9]{1,3}(\.[0-9]{1,3}){3}|@[a-z0-9.-]+\.[a-z]{2,}' -- ':!*sdkconfig*'   # 何も出ないこと
+  git commit -m '...' && git push
+  ```
